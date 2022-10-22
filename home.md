@@ -1,4 +1,4 @@
-![Phantom Desktop](./images/banner.png)
+![Phantom Desktop](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/banner.png)
 
 [![Build](https://github.com/jhm-ciberman/phantom-desktop/actions/workflows/build.yaml/badge.svg?branch=master)](https://github.com/jhm-ciberman/phantom-desktop/actions/workflows/build.yaml)
 ![For Windows](https://img.shields.io/badge/for-Windows-blue)
@@ -34,21 +34,21 @@ The first time you start Phantom Desktop the application will download the AI mo
 
 When you start Phantom Desktop a new project is created. You can add images to the project by using the **Add images** button in the toolbar to add images from your computer. You can also use the **Add folder** button to add all the images in a folder and its subfolders.
 
-![Main screen](./images/main-screen.jpg)
+![Main screen](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/main-screen.jpg)
 
 Once you add images to the project Phantom Desktop will automatically detect faces in each image. The progress of the face detection can be seen in the status bar at the bottom of the screen. Images with faces detected will have a small ![Person icon](./images/person-icon.png) person icon in the bottom right corner of the image.
 
-![Main screen with faces detected](./images/main-screen-faces.jpg)
+![Main screen with faces detected](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/main-screen-faces.jpg)
 
 ## Group similar faces
 
 Phantom Desktop has a face detection and clasification tool that let you classify thousands of images of different people in a matter of minutes. To begin, add images to the project and wait for the face detection to finish. Once the face detection is finished, click on the **Group Similar Faces** button in the toolbar. Phantom Desktop will show the results of the face clustering in a new window.
 
-![Face clustering results](./images/face-clustering.jpg)
+![Face clustering results](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/face-clustering.jpg)
 
 In the face clustering window you can see the results of the face clustering. The images are grouped by similarity. You can click on any group to see the faces in that group. 
 
-![Face clustering results](./images/face-clustering-group-details.jpg)
+![Face clustering results](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/face-clustering-group-details.jpg)
 
 > **Info:** Results will be automatically saved when you save the project.
 
@@ -64,7 +64,7 @@ In the face clustering window you can see the results of the face clustering. Th
 
 When Phantom Desktop detects that there are similar faces but it is not confident enough to merge them, it will show a face merging wizard to ask you some questions about the faces. 
 
-![Face merging wizard](./images/face-merging-wizard.jpg)
+![Face merging wizard](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/face-merging-wizard.jpg)
 
 You can answer the questions to improve the results of the face clustering:
 
@@ -81,7 +81,7 @@ Other use cases are correcting the perspective of images taken from a drone, car
 
 To use the perspective correction tool, select the image you want to correct in the project and click on the **Perspective correction** button in the toolbar. Phantom Desktop will show the image in a new window.
 
-![Perspective correction](./images/perspective-correction.jpg)
+![Perspective correction](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/perspective-correction.jpg)
 
 This window let you adjust the perspective of the image. 
 
@@ -98,7 +98,7 @@ The deblur tool lets you remove blur from an image. This tool uses Lucy-Richards
 
 To use the deblur tool, select the image you want to deblur in the project and click on the **Deblur** button in the toolbar. Phantom Desktop will show the image in a new window.
 
-![Deblur](./images/deblur.jpg)
+![Deblur](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/deblur.jpg)
 
 This window let you adjust the deblur parameters. 
 
@@ -118,11 +118,11 @@ The following image illustrates the difference between some of the blur types:
 
 Type of blur | Parameters | Example PSF kernel
 ------------ | ---------- | ------------------
-Gaussian blur | - **Sigma**: The standard deviation of the Gaussian blur. | ![Gaussian blur](./images/psf-gaussian.png)
-Motion blur | - **Angle**: The angle of the motion blur.<br> - **Length**: The length of the motion blur. <br> - **Width**: The width of the motion blur. | ![Motion blur](./images/psf-motion.png)
-Box blur | - **Size**: The size of the box blur. | ![Box blur](./images/psf-box.png)
-Disk blur | - **Radius**: The size of the disk blur. | ![Disk blur](./images/psf-disk.png)
-Custom | - **PSF kernel**: The PSF kernel to use for the deconvolution. You can choose any grayscale image to use as a PSF kernel. <br> - **Scale**: The scale of the PSF kernel. | ![Custom blur](./images/psf-custom.png)
+Gaussian blur | - **Sigma**: The standard deviation of the Gaussian blur. | ![Gaussian blur](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/psf-gaussian.png)
+Motion blur | - **Angle**: The angle of the motion blur.<br> - **Length**: The length of the motion blur. <br> - **Width**: The width of the motion blur. | ![Motion blur](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/psf-motion.png)
+Box blur | - **Size**: The size of the box blur. | ![Box blur](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/psf-box.png)
+Disk blur | - **Radius**: The size of the disk blur. | ![Disk blur](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/psf-disk.png)
+Custom | - **PSF kernel**: The PSF kernel to use for the deconvolution. You can choose any grayscale image to use as a PSF kernel. <br> - **Scale**: The scale of the PSF kernel. | ![Custom blur](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/psf-custom.png)
 
 - **Number of iterations**: The number of iterations to use in the deconvolution process. The default value is 10 to create a fast preview, but you should use a higher value (100 to 500 are good values) as soon as you have selected the blur and configured the other parameters.
 - **Progressive preview**: Check this option to see a progressive preview of the deconvolution process. This is useful when you are using a high number of iterations to see the progress of the deconvolution process. Uncheck this option if you are getting artifacts in the preview.
