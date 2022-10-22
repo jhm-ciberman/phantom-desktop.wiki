@@ -25,7 +25,7 @@ Phantom Desktop is an application for forensic digital image processing.
 
 ## Installation
 
-To get started, download the latest release from the [releases page](https://githuh.com/jhm-ciberman/phantom-desktop/releases). Unzip the file and 
+To get started, download the latest release from the [releases page](https://github.com/jhm-ciberman/phantom-desktop/releases). Unzip the file and 
 run it. 
 
 The first time you start Phantom Desktop the application will download the AI models required for face detection and clustering. This may take a few minutes.
