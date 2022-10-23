@@ -36,7 +36,7 @@ When you start Phantom Desktop a new project is created. You can add images to t
 
 ![Main screen](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/main-screen.jpg)
 
-Once you add images to the project Phantom Desktop will automatically detect faces in each image. The progress of the face detection can be seen in the status bar at the bottom of the screen. Images with faces detected will have a small ![Person icon](./images/person-icon.png) person icon in the bottom right corner of the image.
+Once you add images to the project Phantom Desktop will automatically detect faces in each image. The progress of the face detection can be seen in the status bar at the bottom of the screen. Images with faces detected will have a small ![Person icon](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/person-icon.png) person icon in the bottom right corner of the image.
 
 ![Main screen with faces detected](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/main-screen-faces.jpg)
 
@@ -112,7 +112,7 @@ This window let you adjust the deblur parameters.
 
 The following image illustrates the difference between some of the blur types:
 
-![Blur comparison](./images/blur-comparison.png)
+![Blur comparison](https://github.com/jhm-ciberman/phantom-desktop/wiki/images/blur-comparison.png)
 
 
 
